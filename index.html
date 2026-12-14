@@ -82,6 +82,7 @@ table.dt tr:hover td{background:#f8f6fb}
 footer{border-top:1px solid var(--line);color:var(--mut);font-size:11px;padding:18px 34px;text-align:center}
 @media(max-width:900px){.chartgrid{grid-template-columns:1fr}.swotgrid{grid-template-columns:1fr}.sq:nth-child(odd){border-right:none}}
 
+.newpill{display:inline-block;background:var(--plum);color:#fff;font-size:9px;font-weight:700;letter-spacing:.8px;padding:1px 6px;border-radius:9px;vertical-align:middle}
 </style>
 </head>
 <body>
@@ -94,6 +95,7 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:11px;padding:
   <button data-t="overview">Analysis</button>
   <button data-t="apprec">Appreciation</button>
   <button data-t="explorer">Data Explorer</button>
+  <button data-t="actives">Active Listings</button>
   <button data-t="method">Methodology</button>
 </nav>
 <main>
@@ -161,6 +163,34 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:11px;padding:
   </div>
   <div class="kpis" id="exKpis"></div>
   <div style="overflow-x:auto"><table class="dt" id="exTable"><thead></thead><tbody></tbody></table></div>
+</section>
+
+<section class="tab" id="actives">
+  <h2>Active Listings: Vail &amp; Lionshead</h2>
+  <p class="lead">Fractional shares currently for sale in Vail and Lionshead, listed over $400,000, with a share of 1/7 or smaller (1/7, 1/8, 1/9, 1/12, fixed weeks). Newest listings first; <span class="newpill">NEW</span> = listed in the 30 days before the pull. Share and use terms are taken from each listing's MLS remarks.</p>
+  <div class="kpis"><div class="kpi"><div class="n">19</div><div class="l">Active listings</div></div><div class="kpi"><div class="n">$525,000</div><div class="l">Median list price</div></div><div class="kpi"><div class="n">$410,000 &ndash; $1,750,000</div><div class="l">Price range</div></div><div class="kpi"><div class="n">2</div><div class="l">Listed in last 30 days</div></div></div>
+  <div style="overflow-x:auto"><table class="dt" id="actTable"><thead><tr><th>MLS #</th><th>Building</th><th>Area</th><th>Address</th><th>Share / use</th><th class="num">List price</th><th class="num">Orig. price</th><th class="num">BD</th><th class="num">BA</th><th class="num">SF</th><th>Listed</th><th class="num">ADOM / CDOM</th><th class="num">HOA (MLS)</th><th>Listing agent</th></tr></thead><tbody>
+<tr><td>1015576 <span class="newpill">NEW</span></td><td>Solaris Residences (Heart of Vail Villas)</td><td>Vail Village</td><td>141 E Meadow Dr 4A East</td><td>1/8 share, up to 42 nights/yr</td><td class="num">$1,750,000</td><td class="num">$1,750,000</td><td class="num">4</td><td class="num">5</td><td class="num">2,789</td><td>11/28/2026</td><td class="num">16 / 16</td><td class="num">$3,500/mo</td><td>Brian Butts</td></tr>
+<tr><td>1015540 <span class="newpill">NEW</span></td><td>The Sebastian Residence Club</td><td>Vail Village</td><td>16 Vail Rd 405</td><td>Fixed Christmas week + week 13</td><td class="num">$525,000</td><td class="num">$525,000</td><td class="num">3</td><td class="num">4</td><td class="num">1,820</td><td>11/23/2026</td><td class="num">21 / 21</td><td class="num">$22,000/yr</td><td>Terry Melendy</td></tr>
+<tr><td>1015446</td><td>Austria Haus Club</td><td>Vail Village</td><td>242 E Meadow Dr 104-1</td><td>1/9 deeded, 5 wks/yr (2 winter, 2 summer, 1 float)</td><td class="num">$410,000</td><td class="num">$410,000</td><td class="num">3</td><td class="num">3</td><td class="num">1,519</td><td>11/06/2026</td><td class="num">38 / 400</td><td class="num">$5,040/qtr</td><td>Jean Mitchell</td></tr>
+<tr><td>1015426</td><td>The Lion</td><td>Lionshead</td><td>701 W Lionshead Cir E307</td><td>1/8 share, 42 nights/yr</td><td class="num">$945,000</td><td class="num">&ndash;</td><td class="num">3</td><td class="num">3</td><td class="num">1,904</td><td>11/03/2026</td><td class="num">41 / 41</td><td class="num">$5,700/qtr</td><td>Michael Friedberg</td></tr>
+<tr><td>1015244</td><td>Four Seasons Residence Club Vail</td><td>Vail Village</td><td>1 Vail Rd 4103D</td><td>1/12 deeded, 4 wks/yr + 7 nights</td><td class="num">$1,475,000</td><td class="num">$1,475,000</td><td class="num">3</td><td class="num">3</td><td class="num">2,669</td><td>09/30/2026</td><td class="num">75 / 75</td><td class="num">$6,353.17/qtr</td><td>Kelly VanHee</td></tr>
+<tr><td>1015142</td><td>Gravity Haus Vail</td><td>Vail Village</td><td>352 E Meadow Dr N</td><td>1/8 deeded, 6 wks/yr</td><td class="num">$450,000</td><td class="num">$450,000</td><td class="num">3</td><td class="num">4</td><td class="num">1,772</td><td>09/12/2026</td><td class="num">93 / 93</td><td class="num">$4,453.80/qtr</td><td>Chadd Ziegler</td></tr>
+<tr><td>1015097</td><td>One Willow Bridge Rd</td><td>Vail Village</td><td>1 Willow Bridge Rd 11</td><td>7 wks/yr (3 winter, 3 summer, 1 float)</td><td class="num">$1,275,000</td><td class="num">$1,275,000</td><td class="num">3</td><td class="num">3</td><td class="num">2,108</td><td>09/04/2026</td><td class="num">101 / 101</td><td class="num">$8,892/qtr</td><td>Therese Lester</td></tr>
+<tr><td>1015052</td><td>One Willow Bridge Rd</td><td>Vail Village</td><td>1 Willow Bridge Rd 12</td><td>7 wks/yr (3 winter, 3 summer, 1 float)</td><td class="num">$1,325,000</td><td class="num">$1,325,000</td><td class="num">3</td><td class="num">3</td><td class="num">1,769</td><td>08/28/2026</td><td class="num">108 / 108</td><td class="num">$8,892/qtr</td><td>Therese Lester</td></tr>
+<tr><td>1014963</td><td>Austria Haus Club</td><td>Vail Village</td><td>242 E Meadow Dr 204-6</td><td>1/9 deeded, 5 wks/yr (2 winter, 2 summer, 1 float)</td><td class="num">$415,000</td><td class="num">$415,000</td><td class="num">3</td><td class="num">3</td><td class="num">1,470</td><td>08/14/2026</td><td class="num">122 / 122</td><td class="num">$5,040/qtr</td><td>Jean Mitchell</td></tr>
+<tr><td>1014877</td><td>Gravity Haus Vail</td><td>Vail Village</td><td>352 E Meadow Dr H</td><td>1/8 deeded, 6 wks/yr</td><td class="num">$475,000</td><td class="num">$475,000</td><td class="num">2</td><td class="num">3</td><td class="num">1,312</td><td>08/05/2026</td><td class="num">117 / 117</td><td class="num">$3,117.15/qtr</td><td>Chadd Ziegler</td></tr>
+<tr><td>1014858</td><td>Austria Haus Club</td><td>Vail Village</td><td>242 E Meadow Dr 205-6</td><td>1/9 deeded, 5 wks/yr (2 winter, 2 summer, 1 float)</td><td class="num">$410,000</td><td class="num">$415,000</td><td class="num">3</td><td class="num">3</td><td class="num">1,425</td><td>08/03/2026</td><td class="num">133 / 400</td><td class="num">$5,040/qtr</td><td>George Emmett</td></tr>
+<tr><td>1014029</td><td>Pacaso (Fall Ridge)</td><td>Vail Golf Course</td><td>1670 Fall Ridge Rd C11</td><td>1/8 LLC co-ownership share</td><td class="num">$799,000</td><td class="num">$799,000</td><td class="num">4</td><td class="num">5</td><td class="num">2,871</td><td>05/02/2026</td><td class="num">226 / 226</td><td class="num">$112.51/mo</td><td>James M Cavoto</td></tr>
+<tr><td>1013551</td><td>The Sebastian Residence Club</td><td>Vail Village</td><td>16 Vail Rd 214</td><td>Fixed weeks 12 + 13 (Holy Week)</td><td class="num">$410,000</td><td class="num">$410,000</td><td class="num">2</td><td class="num">3</td><td class="num">1,195</td><td>02/17/2026</td><td class="num">300 / 300</td><td class="num">$6,335/yr</td><td>Karin Millette</td></tr>
+<tr><td>1013403</td><td>The Sebastian Residence Club</td><td>Vail Village</td><td>16 Vail Rd 427</td><td>Fixed Estate Weeks 51 + 52 (Christmas, New Year&#x27;s)</td><td class="num">$975,000</td><td class="num">$1,075,000</td><td class="num">3</td><td class="num">4</td><td class="num">2,087</td><td>01/28/2026</td><td class="num">320 / 320</td><td class="num">$16,312.63/yr</td><td>Chadd Ziegler</td></tr>
+<tr><td>1013315</td><td>Gravity Haus Vail</td><td>Vail Village</td><td>352 E Meadow Dr P</td><td>1/8 deeded, 6 wks/yr</td><td class="num">$650,000</td><td class="num">$650,000</td><td class="num">3</td><td class="num">4</td><td class="num">2,045</td><td>01/12/2026</td><td class="num">336 / 336</td><td class="num">$5,139.96/qtr</td><td>Chadd Ziegler</td></tr>
+<tr><td>1013131</td><td>Gravity Haus Vail</td><td>Vail Village</td><td>352 E Meadow Dr E</td><td>1/8 deeded, 6 wks/yr</td><td class="num">$500,000</td><td class="num">$500,000</td><td class="num">3</td><td class="num">3</td><td class="num">1,881</td><td>12/05/2025</td><td class="num">374 / 374</td><td class="num">$4,752.89/qtr</td><td>Chadd Ziegler</td></tr>
+<tr><td>1013345</td><td>Gravity Haus Vail</td><td>Vail Village</td><td>352 E Meadow Dr E</td><td>1/8 deeded, 6 wks/yr</td><td class="num">$450,000</td><td class="num">$450,000</td><td class="num">3</td><td class="num">3</td><td class="num">1,881</td><td>12/05/2025</td><td class="num">374 / 461</td><td class="num">$4,752.89/qtr</td><td>Chadd Ziegler</td></tr>
+<tr><td>1012868</td><td>Gravity Haus Vail</td><td>Vail Village</td><td>352 E Meadow Dr K</td><td>1/8 deeded, 6 wks/yr</td><td class="num">$625,000</td><td class="num">$650,000</td><td class="num">3</td><td class="num">4</td><td class="num">2,053</td><td>10/13/2025</td><td class="num">378 / 378</td><td class="num">$5,160.07/qtr</td><td>Chadd Ziegler</td></tr>
+<tr><td>1010184</td><td>Gravity Haus Vail</td><td>Vail Village</td><td>352 E Meadow Dr E</td><td>1/8 deeded, 6 wks/yr</td><td class="num">$525,000</td><td class="num">$600,000</td><td class="num">3</td><td class="num">3</td><td class="num">1,881</td><td>08/21/2024</td><td class="num">845 / 845</td><td class="num">$4,752.89/qtr</td><td>Chadd Ziegler</td></tr>
+</tbody></table></div>
+  <p class="note" style="margin-top:8px;font-size:11px;color:var(--mut)">Source: flexmls (Vail Board of Realtors MLS), Property Class 6 &ndash; Partial Ownership, status Active, pulled 12/14/2026. Not included: a 50% share at Four Seasons Private Residences (1 Vail Rd 5103, $8,000,000; larger than 1/7) and a Park Hyatt Beaver Creek share (Beaver Creek, outside Vail/Lionshead). HOA amounts and frequencies are as entered on the MLS. The Lion E307 has no original price on record.</p>
 </section>
 
 <section class="tab meth" id="method">
